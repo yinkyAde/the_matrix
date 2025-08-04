@@ -1,16 +1,22 @@
-# the_matrix
+# Matrix Rain Animation in Flutter
 
-A new Flutter project.
+A lightweight and high-performance **Matrix rain animation** built with Flutter using `CustomPainter` and `AnimationController`. Inspired by the iconic visuals from *The Matrix*, this project simulates falling green characters with smooth gradients and randomized streams.
 
-## Getting Started
+# Preview
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
+https://github.com/user-attachments/assets/3b0f6fde-81a5-4277-8608-975f1ddbcb05
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+https://github.com/user-attachments/assets/eb54a34f-ac4f-4228-bb7e-4d5651368c86
+
+
+---
+
+## ✨ Features
+
+- 💡 Efficient rendering using `CustomPainter`
+- 🌀 Smooth animations via `AnimationController`
+- 🎯 Performance-optimized with capped vertical streams
+- 📱 Responsive on mobile, tablet, and desktop
+- 🎨 Clean monospace typography and cascading gradient effect
